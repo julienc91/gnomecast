@@ -610,16 +610,16 @@ wheels = [
 
 [[package]]
 name = "pycaption"
-version = "2.3.16"
+version = "2.3.17"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
     { name = "cssutils" },
     { name = "lxml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e4/64/5f76036c8c305d6c1eea7b76ddfcee8f2366e650196a11288226b80d1917/pycaption-2.3.16.tar.gz", hash = "sha256:e5c0a318b191ee64bfbd85bcb9d37feb34c90b9d34983b98c814d249c11d31aa", size = 230324, upload-time = "2026-11-05T13:54:53.153Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b1/b0/f96bf2239c1fbbc6c9abfc3c4266483e340c33cf40d10c90c8d51706c63a/pycaption-2.3.17.tar.gz", hash = "sha256:dfbecdf09309cf329eab05f98e220f771074e084bd6a73cfa6f40f99f84522b2", size = 236611, upload-time = "2026-11-17T09:07:27.18Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b6/5a/e1bdf4d49b5af4719bf525916738b4638accedf13ffab64cf4b49c5ce912/pycaption-2.3.16-py3-none-any.whl", hash = "sha256:18f44659421c9ba56c9e3669acc3097250fee98e905430adb59d4bb218f6bd50", size = 253778, upload-time = "2026-11-05T13:54:51.647Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/1d/4d2ec53189a67ad64f679fea27664a7bd15ad315f0d32ce7a6d1c92a83a2/pycaption-2.3.17-py3-none-any.whl", hash = "sha256:5230793d1ae1081c58c69ae31fc340a319b1c8a99ff9876ec8489a09bb30c5de", size = 260218, upload-time = "2026-11-17T09:07:25.832Z" },
 ]
 
 [[package]]
