@@ -164,6 +164,9 @@ class Transcoder:
     def can_play_audio_stream(self, stream):
         if not stream:
             return True
+        # Chromecasts can't reliably decode multichannel AAC
+        if stream.codec == "aac" and stream.channels > 2:
+            return False
         if self.device.ac3:
             return stream.codec in ("aac", "mp3", "ac3")
         else:
